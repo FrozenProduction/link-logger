@@ -65,6 +65,10 @@ frontend/react/dist/
 .DS_Store
 Thumbs.db
 
+# Local workspace tooling
+.hermes/
+.agents/
+
 # Testing
 coverage/
 .coverage
